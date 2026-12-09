@@ -1,0 +1,24 @@
+{
+  "editor.inlineSuggest.enabled": false,
+  "editor.quickSuggestions": {
+    "other": "off",
+    "comments": "off",
+    "strings": "off"
+  },
+  "editor.suggestOnTriggerCharacters": false,
+  "editor.acceptSuggestionOnEnter": "off",
+  "editor.parameterHints.enabled": true,
+  "editor.hover.delay": 300,
+  "editor.hover.sticky": true,
+  "javascript.validate.enable": true,
+  "editor.showUnused": true,
+  "editor.bracketPairColorization.enabled": true,
+  "editor.guides.bracketPairs": true,
+  "editor.wordBasedSuggestions": "off",
+  "editor.snippetSuggestions": "none",
+  "github.copilot.enable": { "*": false },
+  "github.copilot.editor.enableAutoCompletions": false,
+  "javascript.suggest.enabled": false,
+  "javascript.suggest.autoImports": false,
+  "editor.hover.enabled": true
+}
