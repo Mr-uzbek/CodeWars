@@ -20,5 +20,5 @@
   "github.copilot.editor.enableAutoCompletions": false,
   "javascript.suggest.enabled": false,
   "javascript.suggest.autoImports": false,
-  "editor.hover.enabled": true
+  "editor.hover.enabled": "on"
 }
