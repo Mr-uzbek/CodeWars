@@ -23,3 +23,5 @@ Keyingi mashq uchun boshlang‘ich variant — `filter` yordamida buyurtmalar ro
 - Foydalanuvchi `addLength`, `between` va `nameShuffler` mashqlarini yakunlaganini aytdi. Suhbatda `map()` ichidagi va tashqi `return`, siklda `push()` bilan massiv yig‘ish hamda `join()` bilan massivdan satr hosil qilish ko‘rib chiqildi.
 - Navbatdagi mashq — 0 dan `n` gacha bo‘lgan sonlarning kvadratlarida berilgan raqam necha marta uchrashini sanash.
 - `nbDig` urinishida tashqi `for` kvadratlarni hisoblaydi, ichki `for...of` ularning belgilarini tekshiradi. Qolgan tuzatish — ikkala sikl uchun bitta `count` o‘zgaruvchisini tashqi sikldan oldin `0` bilan e’lon qilish.
+- Foydalanuvchi `nbDig` tuzatilgach ishlaganini aytdi. Keyingi mashq — `welcome` funksiyasida kalit bo‘yicha qiymat topish va standart qiymatni qaytarish.
+- Salomlashuv mashqida til juftliklari JavaScript obyektiga to‘g‘ri o‘tkazildi. Keyingi qadam — `typeof` bilan qiymat turini tekshirish va `Object.hasOwn()` bilan kalit mavjudligini tekshirish orasidagi farqni qo‘llash, so‘ng standart salomlashuvni `return` qilish.
