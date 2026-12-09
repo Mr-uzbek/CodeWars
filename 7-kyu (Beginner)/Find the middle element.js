@@ -13,10 +13,9 @@
 // 10 is the number that fits between 5 and 14 and the index of 10 in the input array is 1.
 
 function gimme(triplet) {
-  let newSomething = [...triplet].sort((a, b) => a - b);
-  let oldSomething = triplet;
-  let newSort = oldSomething.indexOf(newSomething[1]);
-  return newSort;
+  const sorted = [...triplet].sort((a, b) => a - b);
+  const middleIndex = triplet.indexOf(sorted[1]);
+  return middleIndex;
 }
 
 gimme([6, 3, 14]);

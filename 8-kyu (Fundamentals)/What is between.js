@@ -7,7 +7,7 @@
 // --> [1, 2, 3, 4]
 function between(a, b) {
   const score = [];
-  for (i = a; i <= b; i++) {
+  for (let i = a; i <= b; i++) {
     score.push(i);
   }
   return score;
