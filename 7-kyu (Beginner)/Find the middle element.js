@@ -16,7 +16,7 @@ function gimme(triplet) {
   let newSomething = [...triplet].sort((a, b) => a - b);
   let oldSomething = triplet;
   let newSort = oldSomething.indexOf(newSomething[1]);
-  console.log(newSomething, oldSomething, newSort);
+  return newSort;
 }
 
 gimme([6, 3, 14]);
