@@ -35,5 +35,5 @@ Boshlovchi dasturchilar bu kodlarni ko'rib chiqishi, o'z yechimlari bilan solish
 ## 👨‍💻 Muallif
 
 *   **Maxmudbek Jumaniyazov**
-*   GitHub: [@Mr-uzbek](https://github.com/Mr-uzbek)
+*   GitHub: [@maxmudbekuz](https://github.com/maxmudbekuz)
 *   Loyihalar va kurslar: [Maxmudbek.uz](https://Maxmudbek.uz)
