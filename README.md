@@ -1,39 +1,39 @@
-# 🥋 Codewars Solutions
+# 🥋 Codewars yechimlari
 
-This repository contains my collection of solutions for programming challenges (katas) from the [Codewars](https://www.codewars.com/) platform. The challenges are organized by difficulty level, ranging from 8-kyu (easiest) to 1-kyu (hardest).
+Bu repoda [Codewars](https://www.codewars.com/) platformasidagi dasturlash masalalari (katalar) uchun yozgan yechimlarim to'plangan. Masalalar qiyinlik darajasi bo'yicha ajratilgan: 8-kyu (eng oson) dan 1-kyu (eng qiyin) gacha.
 
 ![Codewars Badge](https://www.codewars.com/users/Mr-uzbek/badges/large)
 
-## 📁 Directory Structure
+## 📁 Papkalar tuzilishi
 
-The folders are structured based on the Codewars ranking system, with each level representing a specific difficulty of logic and algorithms:
+Papkalar Codewars reyting tizimi asosida tuzilgan, har bir daraja mantiq va algoritmlarning ma'lum qiyinligini bildiradi:
 
-*   `1-kyu (Expert)` - Expert level problems requiring unconventional approaches, systems programming, and highly complex logic.
-*   `2-kyu (Proficient, Expert)` - Extremely difficult challenges based on advanced Computer Science theories.
-*   `3-kyu (Competent)` - Large and complex systems, difficult architectural design problems.
-*   `4-kyu (Advanced, Competent)` - Complex problems and advanced Object-Oriented Programming (OOP) concepts.
-*   `5-kyu (Novice)` - Serious algorithmic challenges where code optimization and performance matter.
-*   `6-kyu (Intermediate, Novice)` - More complex logic requiring multi-step algorithms.
-*   `7-kyu (Beginner)` - Basic data structures and intermediate logical problems.
-*   `8-kyu (Fundamentals)` - The fundamental rules of programming languages and basic syntax practice.
+*   `1-kyu (Expert)` — noodatiy yondashuv, tizimli dasturlash va juda murakkab mantiq talab qiladigan ekspert darajasidagi masalalar.
+*   `2-kyu (Proficient, Expert)` — Computer Science'ning ilg'or nazariyalariga asoslangan juda qiyin masalalar.
+*   `3-kyu (Competent)` — katta va murakkab tizimlar, arxitekturani loyihalashdagi qiyin masalalar.
+*   `4-kyu (Advanced, Competent)` — murakkab masalalar va obyektga yo'naltirilgan dasturlashning (OOP) ilg'or tushunchalari.
+*   `5-kyu (Novice)` — kodni optimallashtirish va tezlik muhim bo'lgan jiddiy algoritmik masalalar.
+*   `6-kyu (Intermediate, Novice)` — bir necha bosqichli algoritm talab qiladigan murakkabroq mantiq.
+*   `7-kyu (Beginner)` — asosiy ma'lumotlar tuzilmalari va o'rta darajadagi mantiqiy masalalar.
+*   `8-kyu (Fundamentals)` — dasturlash tilining asosiy qoidalari va sintaksisni mashq qilish.
 
-## 💻 Technologies & Languages
+## 💻 Texnologiyalar va tillar
 
-The solutions in this repository are primarily written using modern web technologies:
+Yechimlar asosan zamonaviy veb texnologiyalarida yozilgan:
 *   **JavaScript (Node.js)**
 *   **TypeScript**
 
-## 🚀 How to Use
+## 🚀 Qanday foydalanish
 
-Inside each kyu folder, there are separate files named after the specific challenge. Each file typically contains:
-1. A brief description or requirement of the challenge.
-2. My personal solution (code).
-3. (Optional) Alternative, refactored, or highly optimized solutions.
+Har bir kyu papkasida masala nomi bilan atalgan alohida fayllar bor. Har bir fayl odatda quyidagilardan iborat:
+1. Masalaning qisqacha sharti (Codewars'dagi asl matn, ingliz tilida).
+2. O'zim yozgan yechim (kod).
+3. (Ixtiyoriy) Muqobil, qayta ishlangan yoki optimallashtirilgan yechimlar.
 
-Beginner developers are welcome to review these codes, compare them with their own solutions, and explore new problem-solving approaches.
+Boshlovchi dasturchilar bu kodlarni ko'rib chiqishi, o'z yechimlari bilan solishtirishi va masalani yechishning yangi usullarini o'rganishi mumkin.
 
-## 👨‍💻 Author
+## 👨‍💻 Muallif
 
 *   **Maxmudbek Jumaniyazov**
 *   GitHub: [@Mr-uzbek](https://github.com/Mr-uzbek)
-*   Projects & Courses: [Maxmudbek.uz](https://Maxmudbek.uz)
+*   Loyihalar va kurslar: [Maxmudbek.uz](https://Maxmudbek.uz)
