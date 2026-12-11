@@ -4,6 +4,12 @@ Bu repoda [Codewars](https://www.codewars.com/) platformasidagi dasturlash masal
 
 ![Codewars Badge](https://www.codewars.com/users/Mr-uzbek/badges/large)
 
+## 🔥 Kunlik challenge
+
+> 📅 **12-dekabr, 2026 → 21-fevral, 2027** · har kuni **3 ta kata**: tushunish → o'zim yechish → Codewars'ga yuborish → shu repoga push.
+>
+> Kunlik belgilash va statistika — [LifeOS](https://anbar.uz)'da. Challenge 12-dekabrdan qayta boshlandi (avval kuniga 10 ta kata edi — ish bilan birga real emas).
+
 ## 📁 Papkalar tuzilishi
 
 Papkalar Codewars reyting tizimi asosida tuzilgan, har bir daraja mantiq va algoritmlarning ma'lum qiyinligini bildiradi:
